@@ -1,0 +1,38 @@
+2026-07-22 12:07:01,968 - INFO - app.main - Database tables created successfully.
+2026-07-22 12:07:02,392 - INFO - app.main - Default admin created successfully.
+2026-07-22 12:07:02,393 - INFO - app.main - Application started successfully.
+2026-07-22 12:08:38,611 - INFO - app.services.auth_service - User logged in successfully. User ID: 1
+2026-07-22 12:09:20,261 - INFO - app.services.auth_service - User logged in successfully. User ID: 1
+2026-07-22 12:09:48,855 - INFO - app.services.auth_service - Owner created successfully. Owner ID: 2
+2026-07-22 12:10:27,431 - INFO - app.services.auth_service - Owner created successfully. Owner ID: 3
+2026-07-22 12:10:36,300 - INFO - app.services.auth_service - Owner created successfully. Owner ID: 4
+2026-07-22 12:11:14,665 - INFO - app.services.auth_service - User logged in successfully. User ID: 2
+2026-07-22 12:11:59,396 - INFO - app.services.auth_service - User logged in successfully. User ID: 2
+2026-07-22 12:19:10,547 - INFO - app.services.house_service - House created successfully. House ID: 1
+2026-07-22 12:19:43,886 - INFO - app.services.house_service - House created successfully. House ID: 2
+2026-07-22 12:19:54,252 - INFO - app.services.house_service - House created successfully. House ID: 3
+2026-07-22 12:20:02,154 - INFO - app.services.house_service - Houses retrieved successfully.
+2026-07-22 12:20:55,868 - INFO - app.services.house_service - House retrieved successfully. House ID: 1
+2026-07-22 12:21:34,268 - INFO - app.services.house_service - House updated successfully. House ID: 1
+2026-07-22 12:22:08,516 - INFO - app.services.house_service - House deleted successfully. House ID: 3
+2026-07-22 12:22:51,017 - INFO - app.services.tenant_service - Tenant registered successfully. Tenant ID: 1
+2026-07-22 12:23:29,317 - INFO - app.services.tenant_service - Tenant registered successfully. Tenant ID: 2
+2026-07-22 12:23:55,052 - INFO - app.services.tenant_service - Tenants retrieved successfully.
+2026-07-22 12:24:37,866 - INFO - app.services.tenant_service - Tenant retrieved successfully. Tenant ID: 1
+2026-07-22 12:25:13,835 - INFO - app.services.tenant_service - Tenant updated successfully. Tenant ID: 1
+2026-07-22 12:25:47,695 - INFO - app.services.tenant_service - Tenant deleted successfully. Tenant ID: 2
+2026-07-22 12:27:28,476 - INFO - app.services.auth_service - User logged in successfully. User ID: 5
+2026-07-22 12:28:00,118 - INFO - app.services.auth_service - User logged in successfully. User ID: 5
+2026-07-22 12:37:56,130 - INFO - app.main - Database tables created successfully.
+2026-07-22 12:37:56,153 - INFO - app.main - Default admin already exists.
+2026-07-22 12:37:56,153 - INFO - app.main - Application started successfully.
+2026-07-22 12:41:09,956 - INFO - app.main - Database tables created successfully.
+2026-07-22 12:41:09,980 - INFO - app.main - Default admin already exists.
+2026-07-22 12:41:09,980 - INFO - app.main - Application started successfully.
+2026-07-22 12:41:55,028 - INFO - app.services.payment_service - Payment created successfully. Payment ID: 1
+2026-07-22 12:42:24,252 - INFO - app.services.payment_service - Payments retrieved successfully.
+2026-07-22 12:43:30,800 - INFO - app.services.auth_service - User logged in successfully. User ID: 1
+2026-07-22 12:43:44,928 - INFO - app.services.report_service - Dashboard report generated successfully.
+2026-07-22 12:44:12,719 - INFO - app.services.report_service - House report generated successfully.
+2026-07-22 12:44:41,785 - INFO - app.services.report_service - Tenant report generated successfully.
+2026-07-22 12:45:07,545 - INFO - app.services.report_service - Payment report generated successfully.
